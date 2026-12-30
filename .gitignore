@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+ 
+# Secrets - NEVER upload these
+.streamlit/secrets.toml
+.env
+ 
+# Files the app creates while running
+progress_history.csv
+temp_audio.*
+ 
+# Mac
+.DS_Store

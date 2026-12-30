@@ -1,0 +1,4 @@
+streamlit
+faster-whisper
+av<19
+pandas
